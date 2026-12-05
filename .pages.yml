@@ -30,7 +30,10 @@ content:
     - pokoj
     - pracuje
     primary: imie_nazwisko
-    sort: imie_nazwisko
+    sort: [imie_nazwisko]
+    default:
+      sort: imie_nazwisko
+      order: asc
   fields:
   - name: imie_nazwisko
     label: Imię i nazwisko
